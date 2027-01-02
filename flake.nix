@@ -128,7 +128,7 @@
             grep -q 'accent: "#7aa2f7"' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Colors.qml
             grep -q 'sel1: "#292e42"' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Colors.qml
             grep -q 'comment: "#565f89"' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Colors.qml
-            grep -q 'glassAlpha: 0.65' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Config.qml
+            grep -q 'glassAlpha: 1' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Config.qml
             grep -q 'fontSans: "Inter"' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Config.qml
             grep -q 'fontMono: "JetBrainsMono Nerd Font"' ${themixCfg.programs.kiri.finalPackage.configDir}/services/Config.qml
             touch $out

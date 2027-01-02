@@ -18,12 +18,11 @@ let
 
   themeColors = themixTheme.colors or { };
   themeFonts = themixTheme.fonts or { };
-  themeOpacity = themixTheme.opacity or { };
 
   resolvedColors = themeColors // cfg.colors;
 
   resolvedSettings = {
-    glassAlpha = if cfg.glassAlpha != null then cfg.glassAlpha else (themeOpacity.terminal or null);
+    glassAlpha = cfg.glassAlpha;
     fontSans =
       if cfg.fonts.sans != null then cfg.fonts.sans else ((themeFonts.sansSerif or { }).name or null);
     fontMono =
@@ -83,7 +82,7 @@ in
     glassAlpha = lib.mkOption {
       type = lib.types.nullOr (lib.types.numbers.between 0.0 1.0);
       default = null;
-      description = "Base translucency for frosted glass surfaces (0.0 to 1.0). Defaults to `theme.opacity.terminal` or `0.42`.";
+      description = "Base opacity for shell surfaces (0.0 to 1.0). Defaults to `1.0` (opaque).";
     };
 
     fonts = {

@@ -45,9 +45,9 @@ Singleton {
     readonly property color warning: Colors.pink
     readonly property color success: Colors.green
 
-    // Frosted glass tokens
+    // Surface opacity tokens
     readonly property real glassAlpha: Config.glassAlpha
-    readonly property real glassHoverAlpha: 0.56
+    readonly property real glassHoverAlpha: glassAlpha >= 1.0 ? 1.0 : 0.56
     readonly property real glassElevatedAlpha: 0.34
     readonly property real borderAlpha: 0.45
     readonly property real subtleBorderAlpha: 0.28
@@ -59,7 +59,7 @@ Singleton {
     readonly property color glassCapsuleBorder: Qt.alpha(fg0, 0.08)
     readonly property color glassRim: Qt.alpha(fg0, 0.10)
     readonly property color glassHover: Qt.alpha(surface, glassHoverAlpha)
-    readonly property color glassActive: Qt.alpha(hover, 0.68)
+    readonly property color glassActive: Qt.alpha(hover, glassAlpha >= 1.0 ? 1.0 : 0.68)
     readonly property color glassBorder: Qt.alpha(border, borderAlpha)
     readonly property color glassSubtleBorder: Qt.alpha(border, subtleBorderAlpha)
     readonly property color shadowColor: Qt.alpha(bg0, shadowAlpha)

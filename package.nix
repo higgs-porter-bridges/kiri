@@ -29,7 +29,7 @@ let
     };
 
   defaultSettings = {
-    glassAlpha = 0.42;
+    glassAlpha = 1.0;
     fontSans = "Noto Sans";
     fontMono = "0xProto Nerd Font";
     fontIcon = "0xProto Nerd Font Propo";
